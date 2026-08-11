@@ -9,9 +9,11 @@
 
 | Evaluation Field | Researcher Analysis |
 | :--- | :--- |
-| **Problem Addressed** <br>*(1-2 lines)* | Spatial transcriptomic technologies promise to resolve cellular wiring diagrams of tissues in health and disease, but comprehensive mapping of cell types in situ remains a challenge. Cell2location is a Bayesian model that can resolve fine-grained cell types in spatial transcriptomic data and create comprehensive cellular maps of diverse tissues. Cell2location accounts for technical sources of variation and borrows statistical strength across locations, thereby enabling the integration of single-cell and spatial transcriptomics with higher sensitivity and resolution than existing tools.  |
-| **Methodology & Approach** <br>*(2-3 lines)* | We assessed cell2location in three different tissues and show improved mapping of fine-grained cell types. In the mouse brain, we discovered fine regional astrocyte subtypes across the thalamus and hypothalamus. In the human lymph node, we spatially mapped a rare pre-germinal center B cell population. In the human gut, we resolved fine immune cell populations in lymphoid follicles.  |
-| **Key Results & Findings** <br>*(2-3 lines)* | _[your notes here]_ |
-| **Limitations Identified** <br>*(1-2 lines)* | _[your notes here]_ |
-| **Future Scope** <br>*(2-3 lines)* | _[your notes here]_ |
-| **Project Relevance** <br>*(1-2 lines)* | _[your notes here]_ |
+| **Problem Addressed** <br>*(1-2 lines)* | The critical stage of every de novo genome assembler is identifying paths in assembly graphs that correspond to the reconstructed genomic sequences. The existing algorithmic methods struggle with this, primarily due to repetitive regions causing complex graph tangles, leading to fragmented assemblies.  |
+
+| **Methodology & Approach** <br>*(2-3 lines)* | GNNome is a framework for path identification based on geometric deep learning that enables training models on assembly graphs without relying on existing assembly strategies. By leveraging only the symmetries inherent to the problem, GNNome reconstructed assemblies from PacBio HiFi reads with contiguity and quality comparable to those of the state-of-the-art tools across several species. With every new genome assembled telomere-to-telomere, the amount of reliable training data at the disposal increased.  |
+
+| **Key Results & Findings** <br>*(2-3 lines)* | GNNome consistently and substantially outperformed HiCanu and Verkko in contiguity. On CHM13 chromosome 11, GNNome correctly resolved a centromeric tangle into one contig where hifiasm fragmented it into three. It beat hifiasm's NG50 by 25% and 3% when tested on human and M. musculus datasets.  |
+| **Limitations Identified** <br>*(1-2 lines)* | The current work is limited to haploid genome assembly. So that can be extended. Other notable limitations were that it copied the errors from missing edges in the overlap phase |
+| **Future Scope** <br>*(2-3 lines)* | GNNome is currently limited to the haploid genome assembky. It can be extended to diploid and polyploid genome assemblies as well.|
+| **Project Relevance** <br>*(1-2 lines)* | Finding the correct path through an assembly graph is an essential step in genome assembly. This paper majorly studies that.  |
